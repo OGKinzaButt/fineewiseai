@@ -1,4 +1,6 @@
 # FinWise AI
+👉 🔗 Try Live Demo: FineWise AI — Live Demo 
+👉 🔗 View Presentation: FineWise AI — Prezi Presentation
 
 AI-Powered Personal Financial Analysis & Smart Budget Assistant — a
 Streamlit + LangChain educational prototype.
